@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HundredAcreLogistics")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4d24785b903060fc344fe89d1f60a4e4808d7030")]
 [assembly: System.Reflection.AssemblyProductAttribute("HundredAcreLogistics")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HundredAcreLogistics")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
